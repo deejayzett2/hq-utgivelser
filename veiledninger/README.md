@@ -12,5 +12,7 @@ Kort om hvert program fra Nes IT-Hjelper og hvordan det brukes. Alle installeres
 | [HQ Maestro Videomaker](hq-videomaker.md) | Musikkvideoer i takt med sangen |
 | [Scoreboard](scoreboard.md) | Resultattavle for idrett og paintball |
 | [E-Sport Updater](esport-updater.md) | Holder spillene på klubbens PC-er oppdatert |
+| [Pizzadeig](pizzadeig.md) | Mengder, gjær og tidsplan for pizzadeig |
+| [Mockup](mockup.md) | Trykkmaler vist på 3D-plagg |
 
-Lisens kjøpes på [ithjelper.no](https://ithjelper.no). Uten lisens kan de fleste programmene prøves i 10 minutter per økt. E-Sport Updater kan bare vise PC-ene uten lisens.
+Lisens kjøpes på [ithjelper.no](https://ithjelper.no). Uten lisens kan de fleste programmene prøves i 10 minutter per økt. E-Sport Updater kan bare vise PC-ene uten lisens. Pizzadeig og Mockup trenger ingen lisens.
