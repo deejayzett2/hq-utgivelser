@@ -34,6 +34,10 @@ Klientene installeres med `install-windows.ps1` fra pakken (`-Rolle Klient` med 
   - PC-er med egen Epic-konto i arket logges inn én etter én. «Hopp over» går til neste. Admin sier fra hvis nettleseren var logget inn med en annen e-post enn den i arket.
   - Passord for alt annet enn Steam lagres bare kryptert i admin, og vises under **🔑 Passord** per PC (Vis og Kopier).
 - **Programmer:** installer, oppdater og avinstaller programmer med Chocolatey, på én PC eller alle.
+- **Windows-brukere** (fane per PC): se, opprett, gi nytt navn, aktiver/deaktiver, gjør til administrator og slett lokale brukere. Ny bruker og nytt passord kan sendes til flere PC-er samtidig.
+  - Passord kan ikke leses, bare erstattes, og lagres ikke i admin. Passordet til en Microsoft-konto endres hos Microsoft.
+  - Den siste aktive administratoren kan ikke fjernes eller deaktiveres, systemkontoer kan ikke endres, og en bruker som er logget på, må logges av før den kan slettes. Brukerens filer slettes bare når du krysser av for det.
+- **🖼 Bakgrunn og låseskjerm** (samme fane): sett bilde på én eller flere PC-er. Bakgrunnen gjelder alle eller valgte brukere. Den som er logget på, får den med en gang, andre ved neste innlogging. Låseskjermen gjelder hele PC-en, og brukerne kan ikke bytte den før du trykker «Fjern låseskjermbilde».
 - **Agent-innstillinger:** sjekkintervall og automatisk oppdatering i et tidsvindu (standard 03–07). «Bruk på alle tilkoblede PCer».
 - **Oppdater klienter:** admin henter den nye klienten selv, fra sin egen mappe eller fra nettet, og kontrollerer signaturen.
 - **Eksporter/Importer:** PC-liste, fingerprints og valgfritt tokens, kryptert med passord.
@@ -46,6 +50,8 @@ Bruk helst **VPN** (WireGuard eller Tailscale), så virker det som på klubbnett
 - **Battle.net** har ingen kommandolinje. «Start Battle.net» starter appen for den som er logget på Windows, og den oppdaterer selv når «Hold spillene mine oppdatert» er på. Virker ikke når ingen er logget på.
 - **Steam Guard:** Kontoer → Steam → *Test innlogging*. Med kontoens `shared_secret` lager PC-ene koden selv.
 - **Epic** bruker Legendary, som er uoffisielt.
+- **Windows-brukere, bakgrunn og låseskjerm** krever versjon 0.1.29b eller nyere på både admin og klient. Bruk «Oppdater klienter» først.
+- **Låseskjermbilde** virker kanskje ikke på Windows Home.
 - Det sjekkes ikke om noen spiller mens det oppdateres. Bruk tidsvinduet.
 
 ## Lisens
